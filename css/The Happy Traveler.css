@@ -1,0 +1,860 @@
+/* =======================================================
+   RESET
+======================================================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Poppins', sans-serif;
+    background-color:#f5f5f5;
+    color:#333;
+    line-height:1.6;
+}
+
+/* =======================================================
+   HEADER
+======================================================= */
+
+header{
+    background-color:#003049;
+    position:sticky;
+    top:0;
+    z-index:1000;
+    box-shadow:0 4px 10px rgba(0,0,0,.25);
+}
+
+/* =======================================================
+   NAVIGATION
+======================================================= */
+
+nav{
+    width:90%;
+    margin:auto;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:18px 0;
+}
+
+/* ---------- Logo ---------- */
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:15px;
+}
+
+.logo img{
+    width:95px;
+    height:95px;
+    border-radius:50%;
+    transition:.4s;
+}
+
+.logo img:hover{
+    transform:rotate(10deg) scale(1.12);
+}
+
+.logo h2{
+    color:white;
+    font-size:32px;
+    font-weight:600;
+}
+
+/* ---------- Menu ---------- */
+
+nav ul{
+    display:flex;
+    list-style:none;
+    gap:35px;
+}
+
+nav ul li a{
+    text-decoration:none;
+    color:white;
+    font-weight:500;
+    transition:.35s;
+    position:relative;
+}
+
+/* Línea animada */
+
+nav ul li a::after{
+
+    content:"";
+
+    position:absolute;
+
+    left:0;
+
+    bottom:-6px;
+
+    width:0;
+
+    height:3px;
+
+    background:#f77f00;
+
+    transition:.35s;
+
+}
+
+nav ul li a:hover{
+
+    color:#fcbf49;
+
+}
+
+nav ul li a:hover::after{
+
+    width:100%;
+
+}
+
+/* =======================================================
+   HERO
+======================================================= */
+
+.hero{
+
+    min-height:92vh;
+
+    background-image:
+    linear-gradient(
+    rgba(0,0,0,.55),
+    rgba(0,0,0,.45)
+    ),
+    url("../assets/img/hero.jpg");
+
+    background-size:cover;
+
+    background-position:center;
+
+    background-attachment:fixed;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    text-align:center;
+
+    padding:30px;
+
+}
+
+/* ---------- Hero Content ---------- */
+
+.hero-content{
+
+    max-width:850px;
+
+}
+
+.hero h1{
+
+    color:white;
+
+    font-size:70px;
+
+    margin-bottom:25px;
+
+    text-shadow:4px 4px 12px rgba(0,0,0,.45);
+
+}
+
+.hero p{
+
+    color:white;
+
+    font-size:23px;
+
+    margin-bottom:45px;
+
+}
+
+/* ---------- Main Button ---------- */
+
+.button{
+
+    display:inline-block;
+
+    background:#f77f00;
+
+    color:white;
+
+    text-decoration:none;
+
+    padding:16px 42px;
+
+    font-size:18px;
+
+    border-radius:40px;
+
+    transition:.35s;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.25);
+
+}
+
+.button:hover{
+
+    background:#fcbf49;
+
+    color:#003049;
+
+    transform:translateY(-5px);
+
+    box-shadow:0 15px 30px rgba(0,0,0,.35);
+
+}
+
+/* =======================================================
+   GENERAL SECTIONS
+======================================================= */
+
+section{
+
+    padding:90px 10%;
+
+}
+
+.section-title{
+
+    text-align:center;
+
+    margin-bottom:60px;
+
+}
+
+.section-title h2{
+
+    font-size:42px;
+
+    color:#003049;
+
+    margin-bottom:15px;
+
+}
+
+.section-title p{
+
+    color:#666;
+
+    max-width:700px;
+
+    margin:auto;
+
+    font-size:18px;
+
+}
+
+/* =======================================================
+   DESTINATIONS
+======================================================= */
+
+.cards-container{
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:stretch;
+
+    gap:40px;
+
+    flex-wrap:wrap;
+
+}
+
+/* =======================================================
+   CARD
+======================================================= */
+
+.card{
+
+    width:360px;
+
+    background:white;
+
+    border-radius:20px;
+
+    overflow:hidden;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.18);
+
+    transition:.4s;
+
+}
+
+.card:hover{
+
+    transform:translateY(-12px);
+
+    box-shadow:0 20px 40px rgba(0,0,0,.30);
+
+}
+
+/* ---------- Image ---------- */
+
+.card img{
+
+    width:100%;
+
+    height:240px;
+
+    object-fit:cover;
+
+    transition:.45s;
+
+}
+
+.card:hover img{
+
+    transform:scale(1.08);
+
+}
+
+/* ---------- Card Content ---------- */
+
+.card-content{
+
+    padding:25px;
+
+}
+
+.card-content h3{
+
+    color:#003049;
+
+    font-size:28px;
+
+    margin-bottom:15px;
+
+}
+
+.card-content p{
+
+    color:#666;
+
+    margin-bottom:25px;
+
+    text-align:justify;
+
+}
+
+/* ---------- Card Button ---------- */
+
+.card-button{
+
+    display:inline-block;
+
+    background:#003049;
+
+    color:white;
+
+    text-decoration:none;
+
+    padding:12px 25px;
+
+    border-radius:30px;
+
+    transition:.35s;
+
+}
+
+.card-button:hover{
+
+    background:#f77f00;
+
+    transform:scale(1.05);
+
+}
+
+
+
+
+
+/* =======================================================
+   GALLERY
+======================================================= */
+
+.gallery-container{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:25px;
+
+    flex-wrap:wrap;
+
+}
+
+/* ---------- Gallery Images ---------- */
+
+.gallery-container img{
+
+    width:280px;
+
+    height:200px;
+
+    object-fit:cover;
+
+    border-radius:15px;
+
+    box-shadow:0 8px 18px rgba(0,0,0,.20);
+
+    transition:.45s;
+
+}
+
+.gallery-container img:hover{
+
+    transform:scale(1.08);
+
+    box-shadow:0 18px 35px rgba(0,0,0,.35);
+
+}
+
+/* ---------- Pending Images ---------- */
+
+.gallery-container img[src=""]{
+
+    background:#dddddd;
+
+    border:3px dashed #999;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    min-height:200px;
+
+}
+
+/* =======================================================
+   SMALL DETAILS
+======================================================= */
+
+.card,
+.gallery-container img,
+.button,
+.card-button,
+nav ul li a{
+
+    cursor:pointer;
+
+}
+
+/* Soft animation */
+
+.card,
+.gallery-container img{
+
+    animation:fadeUp .8s ease;
+
+}
+
+/* =======================================================
+   KEYFRAMES
+======================================================= */
+
+@keyframes fadeUp{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(25px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+/* =======================================================
+   CONTACT
+======================================================= */
+
+form{
+
+    max-width:850px;
+
+    margin:auto;
+
+    background:white;
+
+    padding:45px;
+
+    border-radius:20px;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.15);
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:18px;
+
+}
+
+form label{
+
+    font-weight:600;
+
+    color:#003049;
+
+}
+
+form input,
+form select,
+form textarea{
+
+    padding:15px;
+
+    font-size:16px;
+
+    border:2px solid #d8d8d8;
+
+    border-radius:10px;
+
+    transition:.35s;
+
+    font-family:'Poppins', sans-serif;
+
+}
+
+/* ---------- Focus ---------- */
+
+form input:focus,
+form select:focus,
+form textarea:focus{
+
+    outline:none;
+
+    border-color:#f77f00;
+
+    box-shadow:0 0 12px rgba(247,127,0,.35);
+
+}
+
+/* ---------- Textarea ---------- */
+
+textarea{
+
+    resize:vertical;
+
+    min-height:180px;
+
+}
+
+/* ---------- Radio ---------- */
+
+.radio-group{
+
+    display:flex;
+
+    gap:30px;
+
+    align-items:center;
+
+    flex-wrap:wrap;
+
+}
+
+/* ---------- Buttons ---------- */
+
+.buttons{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:25px;
+
+    margin-top:20px;
+
+}
+
+.buttons input{
+
+    background:#003049;
+
+    color:white;
+
+    border:none;
+
+    cursor:pointer;
+
+    padding:15px 35px;
+
+    border-radius:35px;
+
+    font-weight:600;
+
+    transition:.35s;
+
+}
+
+.buttons input:hover{
+
+    background:#f77f00;
+
+    transform:translateY(-4px);
+
+}
+
+/* =======================================================
+   FOOTER
+======================================================= */
+
+footer{
+
+    margin-top:70px;
+
+    background:#003049;
+
+    color:white;
+
+    text-align:center;
+
+    padding:35px 20px;
+
+}
+
+footer p{
+
+    font-size:16px;
+
+    letter-spacing:1px;
+
+}
+
+/* =======================================================
+   SCROLLBAR
+======================================================= */
+
+::-webkit-scrollbar{
+
+    width:12px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:#e8e8e8;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:#003049;
+
+    border-radius:20px;
+
+}
+
+::-webkit-scrollbar-thumb:hover{
+
+    background:#f77f00;
+
+}
+
+/* =======================================================
+   SELECTION
+======================================================= */
+
+::selection{
+
+    background:#f77f00;
+
+    color:white;
+
+}
+
+/* =======================================================
+   RESPONSIVE
+======================================================= */
+
+@media(max-width:992px){
+
+.hero h1{
+
+    font-size:55px;
+
+}
+
+.hero p{
+
+    font-size:20px;
+
+}
+
+.cards-container{
+
+    justify-content:center;
+
+}
+
+}
+
+
+@media(max-width:768px){
+
+nav{
+
+    flex-direction:column;
+
+    gap:25px;
+
+}
+
+.logo{
+
+    flex-direction:column;
+
+    text-align:center;
+
+}
+
+nav ul{
+
+    flex-direction:column;
+
+    align-items:center;
+
+    gap:18px;
+
+}
+
+.hero{
+
+    background-attachment:scroll;
+
+}
+
+.hero h1{
+
+    font-size:42px;
+
+}
+
+.hero p{
+
+    font-size:18px;
+
+}
+
+.button{
+
+    padding:14px 30px;
+
+}
+
+section{
+
+    padding:70px 7%;
+
+}
+
+.section-title h2{
+
+    font-size:34px;
+
+}
+
+.card{
+
+    width:100%;
+
+}
+
+.gallery-container img{
+
+    width:100%;
+
+    height:250px;
+
+}
+
+form{
+
+    padding:30px;
+
+}
+
+.buttons{
+
+    flex-direction:column;
+
+}
+
+.buttons input{
+
+    width:100%;
+
+}
+
+}
+
+
+@media(max-width:480px){
+
+.hero h1{
+
+    font-size:34px;
+
+}
+
+.hero p{
+
+    font-size:16px;
+
+}
+
+.logo img{
+
+    width:55px;
+
+    height:55px;
+
+}
+
+.logo h2{
+
+    font-size:22px;
+
+}
+
+.section-title h2{
+
+    font-size:28px;
+
+}
+
+form{
+
+    padding:25px;
+
+}
+
+}
